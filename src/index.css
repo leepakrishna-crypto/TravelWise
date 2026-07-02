@@ -1,0 +1,43 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(58, 131, 255, 0.2), transparent 28%),
+    radial-gradient(circle at top right, rgba(255, 153, 0, 0.12), transparent 22%),
+    linear-gradient(180deg, #f5f9ff 0%, #eef4fb 46%, #e9f0f8 100%);
+  color: #0c2340;
+}
+
+body[data-theme='dark'] {
+  background:
+    radial-gradient(circle at top left, rgba(74, 144, 226, 0.18), transparent 24%),
+    radial-gradient(circle at top right, rgba(255, 140, 70, 0.08), transparent 20%),
+    linear-gradient(180deg, #081321 0%, #0a1727 52%, #09111d 100%);
+  color: #e8f1ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(255, 145, 77, 0.3);
+}
+
+.container-xxl {
+  position: relative;
+  z-index: 1;
+}
