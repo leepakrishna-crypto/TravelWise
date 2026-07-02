@@ -1,4 +1,4 @@
-# Global Travel Assistant 🌍
+# TravelWise 🌍
 
 A modern, feature-rich web application designed to help travelers plan their trips, explore destinations, manage budgets, convert currencies, and check weather conditions all in one place.
 
